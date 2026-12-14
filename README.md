@@ -40,6 +40,9 @@ I am 15+.*
   I am shy with showing people my face and voice, so if you have any of my contacts, do not expect me to call you or face reveal
   openly. I have already been judged for my looks.
 
+  I am a multishipper!! Ofc you are allowed to sit with me if you ship any oc with 1x1x1x1 as long as it isn't weird, I'm mainly 
+  off tab most of the time so I might not notice you or care if you sit by me.
+
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=4E5A41&width=435&lines=relationship%3F+%28open%29)](https://git.io/typing-svg)
 
